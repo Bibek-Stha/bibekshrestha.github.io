@@ -180,3 +180,62 @@ section {
     width: 220px;
   }
 }
+
+/* Certifications Cards & Circular Badges */
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 28px 24px;
+}
+
+.cert-badge-wrapper {
+  width: 110px;
+  height: 110px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.cert-badge {
+  width: 94%;
+  height: 94%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.cert-card:hover .cert-badge {
+  transform: scale(1.06);
+}
+
+.cert-details {
+  text-align: left;
+  width: 100%;
+}
+
+.cert-details h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.cert-details p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin-bottom: 14px;
+  opacity: 0.85;
+}
+
+.cert-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
